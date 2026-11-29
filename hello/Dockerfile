@@ -1,4 +1,4 @@
-FROM golang:1.25.1-trixie AS builder
+FROM golang:1.27.4-trixie AS builder
 WORKDIR /app
 COPY go.* ./
 RUN go mod download
